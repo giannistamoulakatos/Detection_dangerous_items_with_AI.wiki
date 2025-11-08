@@ -9,5 +9,6 @@ In the first stage the system detection one dangerous item. The system is develo
 
 # Second Stage
 
+In the second stage the system sending the data with webhook. The results from detection from stage one it will send in one server with webhook and the police take the data from detection. After from this the police it can catch person with dangerous item. The police it have evidence from program for catch person and next it does questions to person for item  
  
 
