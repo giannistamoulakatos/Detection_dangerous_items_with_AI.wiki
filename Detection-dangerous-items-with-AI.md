@@ -4,5 +4,10 @@ The project is one system for safety people. it will use in schools in offices, 
 
 # First Stage 
 
-In the first stage the system detection one dangerous item. The system is developed detection specific dangerous items so that we could to take true data. This is useful to avoid false alerts and send false data to police
+In the first stage the system detection one dangerous item. The system is developed detection specific dangerous items so that we could to take true data. This is useful to avoid false alerts and send false data to police. if the system detected a dangerous item it will show one box that show the dangerous item and doing one 'beep beep' sound. the sound there are for user warn
+
+
+# Second Stage
+
+ 
 
